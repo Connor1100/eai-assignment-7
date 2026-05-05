@@ -1,0 +1,21 @@
+Cross-validation pool: 320 examples
+Held-out test set:     80 examples
+Fold 1: val RMSE = 2.91 sec
+Fold 2: val RMSE = 2.22 sec
+Fold 3: val RMSE = 3.23 sec
+Fold 4: val RMSE = 2.40 sec
+Fold 5: val RMSE = 2.44 sec
+
+CV RMSE: 2.64 +/- 0.37 sec
+Final test RMSE (neural network): 2.72 sec
+Linear baseline test RMSE: 5.45 sec
+Neural network test RMSE:  2.72 sec
+MSE improvement: 75.1%
+1 hidden layer(s): CV RMSE = 2.44 +/- 0.24 sec
+2 hidden layer(s): CV RMSE = 2.61 +/- 0.39 sec
+3 hidden layer(s): CV RMSE = 2.64 +/- 0.37 sec
+
+How much does the neural network improve?
+Where does the linear model fail?
+
+The neural network test showed better accuracy and a smaller RMSE of 2.72 s than the linear model RMSE of 5.45 s. The linear model would fail in nonlinear situations where the perfect prediction follows a curve instead of a straight line. The XOR example would be a situation where it would fail.
